@@ -86,3 +86,6 @@ DOMAIN-SUFFIX,cuhk.edu.hk
 # Creative / Design
 DOMAIN-SUFFIX,adobe.com
 DOMAIN-SUFFIX,unsplash.com
+
+# Technology
+DOMAIN-SUFFIX,nodeseek.com
